@@ -31,7 +31,7 @@ I'm a **Robotics and Digital Systems Engineer** with a passion for developing ro
 ## Key Projects & Achievements
 
 ### Research Publications
-- **First Author**: "Development of a semi-autonomous manipulation pipeline for robotic shelf-picking operations" *(Under Review)*
+- **First Author**: "Development of a semi-autonomous manipulation pipeline for robotic shelf-picking operations" (Accepted for SII, 2026)
 
 ### Robotics Teams
 - **Roborregos** (Tecnológico de Monterrey)
