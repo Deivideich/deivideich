@@ -81,7 +81,7 @@ I'm a **Robotics and Digital Systems Engineer** with a passion for developing ro
 ---
 
 
-[![GitHub 1000 Contributions](https://img.shields.io/badge/Contributions-1000-brightgreen?style=for-the-badge)](https://github.com/deivideich)
+<!---![![GitHub 1000 Contributions](https://img.shields.io/badge/Contributions-1000-brightgreen?style=for-the-badge)](https://github.com/deivideich)-->
 <!---![Profile Views](https://komarev.com/ghpvc/?username=Deivideich&color=brightgreen) -->
 
 </div>
