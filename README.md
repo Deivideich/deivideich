@@ -74,7 +74,7 @@ I'm a **Robotics and Digital Systems Engineer** with a passion for developing ro
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Deivideich&layout=compact&theme=radical)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Deivideich&theme=radical)
+<!---![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Deivideich&theme=radical)--->
 
 </div>
 
