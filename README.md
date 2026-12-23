@@ -39,9 +39,9 @@ Four-wheel mecanum base for [FRIDA](https://github.com/RoBorregos/frida), the Ro
 
 `Embedded architecture` `CAN` `ODrive` `ROS2` `Gazebo` `Docker`
 
-### [Braking system for an autonomous vehicle](https://github.com/vanttec/sdv_embedded)
+### [Steering and braking electronics for an autonomous vehicle](https://github.com/vanttec/sdv_embedded)
 
-VantTec project in collaboration with ZF Friedrichshafen. I designed PCBs for the braking system and worked with the team on the STM32 firmware for its stepper actuator and CAN communication.
+VantTec project in collaboration with ZF Friedrichshafen. I designed the 4-layer STM32 board (revision C) to control the steering and braking motors over CAN. It was manufactured, but not installed in the vehicle. I also worked with the team on the braking firmware.
 
 `STM32` `CAN` `PCB design`
 
